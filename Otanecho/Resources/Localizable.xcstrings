@@ -7941,6 +7941,76 @@
         }
       }
     },
+    "The program, design, and text of this app are protected by copyright. They may not be copied, modified, or redistributed without permission." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このアプリのプログラム・デザイン・文章は、著作権で保護されています。許可なく複製・改変・再配布することはできません。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本应用的程序、设计和文字受著作权保护。未经许可，不得复制、修改或再分发。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本 App 的程式、設計與文字受著作權保護。未經許可，不得複製、修改或再散布。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 앱의 프로그램, 디자인, 텍스트는 저작권으로 보호됩니다. 허가 없이 복제, 수정, 재배포할 수 없습니다."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El programa, el diseño y los textos de esta app están protegidos por derechos de autor. No se pueden copiar, modificar ni redistribuir sin permiso."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le programme, le design et les textes de cette app sont protégés par le droit d’auteur. Ils ne peuvent être ni copiés, ni modifiés, ni redistribués sans autorisation."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Programm, Design und Texte dieser App sind urheberrechtlich geschützt. Sie dürfen ohne Genehmigung weder kopiert noch verändert oder weiterverbreitet werden."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Il programma, il design e i testi di questa app sono protetti da copyright. Non possono essere copiati, modificati o ridistribuiti senza autorizzazione."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O programa, o design e os textos deste app são protegidos por direitos autorais. Não podem ser copiados, modificados nem redistribuídos sem permissão."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Программа, дизайн и тексты этого приложения защищены авторским правом. Их нельзя копировать, изменять или распространять без разрешения."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Program, desain, dan teks aplikasi ini dilindungi hak cipta. Dilarang menyalin, mengubah, atau mendistribusikan ulang tanpa izin."
+          }
+        }
+      }
+    },
     "The speech recognition model for this language isn't available" : {
       "localizations" : {
         "ja" : {

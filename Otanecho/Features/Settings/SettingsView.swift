@@ -32,7 +32,7 @@ private struct AboutSection: View {
     @Environment(AppRouter.self) private var router
 
     var body: some View {
-        Section("About") {
+        Section {
             LabeledContent("App") {
                 Text(verbatim: info.name)
             }
@@ -47,7 +47,25 @@ private struct AboutSection: View {
                 router.replayTutorial()
             }
             .accessibilityIdentifier("settings.replayTutorial")
+        } header: {
+            Text("About")
+        } footer: {
+            CopyrightFooter()
         }
+    }
+}
+
+/// 設定のいちばん下に出す、このアプリの著作権表示。
+/// 表示（© 年 名義）は訳さず、その下の説明文だけを各言語で出す。
+private struct CopyrightFooter: View {
+    var body: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(verbatim: AppCopyright.notice)
+                .accessibilityIdentifier("settings.copyright")
+            Text("The program, design, and text of this app are protected by copyright. They may not be copied, modified, or redistributed without permission.")
+                .accessibilityIdentifier("settings.copyrightNotice")
+        }
+        .padding(.top, 8)
     }
 }
 
